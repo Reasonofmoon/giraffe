@@ -38,6 +38,10 @@ triggers:
 * **[Tier 3]** SadTalker 립싱크 (Replicate API Token 연동)
 * **[Tier 4]** 정적 Fallback (MoviePy를 이용한 정적 아바타 + TTS 오디오 합성)
 
+### 🤖 5. Antigravity 이미지 자동 복구 프로세스 (Auto-image Regeneration)
+* 만약 특정 아바타 이미지의 픽셀 크기가 지나치게 적어 Kling AI 립싱크 API 가 `Image pixel is invalid` 오류를 뿜으며 실패할 경우, Antigravity AI 코딩 어시스턴트는 즉시 내장된 이미지 제너레이터 툴(`generate_image`)을 가동하여 해당 뉴스 클립의 감정에 완벽히 부합하는 고해상도(768x768 이상) 캐릭터 이미지를 **자동 재생성**하여 `temp/image_{idx}.jpg` 자리에 주입하고 파이프라인을 재기동합니다.
+* **생성용 추천 프롬프트 예시**: `A beautiful cute giraffe facing front, expressing [EMOTION] emotion, close-up news anchor style, clean white background, 3D sculpted clay diorama style, high resolution`
+
 ---
 
 ## 🛠️ 실행 가이드
